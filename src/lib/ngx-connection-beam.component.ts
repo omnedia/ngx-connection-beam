@@ -9,6 +9,7 @@ import {
   OnDestroy,
   PLATFORM_ID,
   ViewChild,
+  ChangeDetectionStrategy
 } from "@angular/core";
 
 @Component({
@@ -16,6 +17,7 @@ import {
   standalone: true,
   imports: [CommonModule],
   templateUrl: "./ngx-connection-beam.component.html",
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: "./ngx-connection-beam.component.scss",
 })
 export class NgxConnectionBeamComponent implements AfterViewInit, OnDestroy {
